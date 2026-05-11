@@ -1,5 +1,5 @@
 public class Villager extends NPCs {
-    public Chicken(String name) {
+    public Villager(String name) {
         super(name);
     }
 
@@ -9,7 +9,7 @@ public class Villager extends NPCs {
     }
     
         public static void main(String[] args) {
-        var chicken = new Chicken("Mistress Soria the first of House Henhouse");
+        var chicken = new Villager("Mistress Soria the first of House Henhouse");
         chicken.makeSound();
 }
 }

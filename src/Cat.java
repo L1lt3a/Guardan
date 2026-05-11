@@ -1,4 +1,4 @@
-public class Cat extends FarmAnimal {
+public class Cat extends NPCs {
     public Cat(String name) {
         super(name);
     }

@@ -1,4 +1,5 @@
 public abstract class NPCs {
+    private String name;
 
     public NPCs(String name) {
         this.name = name;
@@ -14,9 +15,8 @@ public abstract class NPCs {
 
     public void clean() {
         System.out.println(name + " cleans the mess.");
-    }    
+    }
 
     public abstract void makeSound();
-
 
 }

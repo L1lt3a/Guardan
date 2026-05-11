@@ -1,4 +1,4 @@
-public class Cow extends FarmAnimal implements Milkable {
+public class Cow extends NPCs implements Milkable {
     public Cow(String name) {
         super(name);
     }
