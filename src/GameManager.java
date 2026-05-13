@@ -16,8 +16,7 @@ public class GameManager {
 
     public void startGame() {
 
-        ArtLoader.showRandom();
-
+        ArtLoader.show("asciiArtFlower.txt");
         System.out.println(" GAME NAME GOES HERE ");
         System.out.println(" ------------------- ");
         System.out.println(" [Enter your name] ");
