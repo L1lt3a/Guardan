@@ -13,23 +13,68 @@ public class GameManager {
 
         System.out.println(" GAME NAME GOES HERE ");
         System.out.println(" THE (room name stuff) ");
-        System.out.println(" Who are you? [Enter your name] ");
+        System.out.println(" [Enter your name] ");
 
         String playerName = scanner.nextLine();
 
         player = new Player(playerName);
 
         System.out.println("/nHey, " + player.getName() + "...");
+        System.out.println(player.getName() + "." + " You need to wake up.");
 
         Room startingRoom = new Room(
-            "ROOM NAME COMES HERE TOO",
-            "ROOM DESCRIPTION - short"
+            player.getName() + "'s " + "Bedroom",
+            "Your comfiest and favourite room, the bedroom."
         
         );
 
         startingRoom.displayRoom();
 
-        gameLoop(); //add game loop after below
+        gameLoop(); 
 
     }
+
+    public void gameLoop() {
+        boolean floating = true;
+
+        while (floating) {
+
+            System.out.println("\nWhat will you do?");
+            System.out.println(" ");
+            System.out.println(" ");
+            System.out.println(" ");
+            System.out.println(" ");
+
+            String action = scanner.nextLine();
+
+            switch (action) {
+                
+                case "1":
+                System.out.println(" ");
+                break;
+
+                case "2":
+                System.out.println(" ");
+                break;
+                
+                case "3":
+                System.out.println(" ");
+                break;
+                
+                case "4":
+                System.out.println(" ");
+                break;
+                
+                case "5":
+                System.out.println(" ");
+                break;
+                
+
+
+            } 
+
+        }
+    }
+
+
 } 
