@@ -16,6 +16,8 @@ public class GameManager {
 
     public void startGame() {
 
+        ArtLoader.showRandom();
+
         System.out.println(" GAME NAME GOES HERE ");
         System.out.println(" ------------------- ");
         System.out.println(" [Enter your name] ");
@@ -58,7 +60,7 @@ public class GameManager {
 
         Room startingRoom = new Room(
             player.getName() + "'s " + "Bedroom",
-            "Your coziest room, the bedroom."
+            "Your coziest room, figurines and posters decorating the wall. "
         
         );
 
