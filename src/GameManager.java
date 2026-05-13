@@ -1,5 +1,8 @@
 import java.util.Scanner;
 
+
+
+
 public class GameManager {
     private Scanner scanner;
     private Player player;
@@ -9,22 +12,53 @@ public class GameManager {
     
     }
 
+//--------------------------------------------------------------
+
     public void startGame() {
 
         System.out.println(" GAME NAME GOES HERE ");
-        System.out.println(" THE (room name stuff) ");
+        System.out.println(" ------------------- ");
         System.out.println(" [Enter your name] ");
 
         String playerName = scanner.nextLine();
 
         player = new Player(playerName);
 
-        System.out.println("/nHey, " + player.getName() + "...");
-        System.out.println(player.getName() + "." + " You need to wake up.");
+        try {
+            Thread.sleep(3000);
+        } catch (InterruptedException ex) {
+            System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
+        }
+
+        System.out.println("Hi, " + player.getName() + "!");
+
+        try {
+            Thread.sleep(3000);
+        } catch (InterruptedException ex) {
+            System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
+        }
+
+        System.out.println(" It's nice to meet you. ");
+
+        try {
+            Thread.sleep(3000);
+        } catch (InterruptedException ex) {
+            System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
+        }
+
+        System.out.println(player.getName() + "," + " you need to wake up.");
+
+        try {
+            Thread.sleep(3000);
+        } catch (InterruptedException ex) {
+            System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
+        }
+
+        System.out.println(" space here or add loading ascii art ");
 
         Room startingRoom = new Room(
             player.getName() + "'s " + "Bedroom",
-            "Your comfiest and favourite room, the bedroom."
+            "Your coziest room, the bedroom."
         
         );
 
