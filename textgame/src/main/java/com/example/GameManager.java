@@ -29,7 +29,7 @@ public class GameManager {
         player = new Player(playerName);
 
         try {
-            Thread.sleep(3000);
+            Thread.sleep(1500);
         } catch (InterruptedException ex) {
             System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
         }
@@ -37,23 +37,23 @@ public class GameManager {
         System.out.println("Hi, " + player.getName() + "!"); //////
 
         try {
-            Thread.sleep(3000);
+            Thread.sleep(1500);
         } catch (InterruptedException ex) {
             System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
         }
 
-        System.out.println(" It's nice to meet you. "); /////
+        System.out.println(" Welcome to your own Garden! "); /////
 
         try {
-            Thread.sleep(3000);
+            Thread.sleep(1500);
         } catch (InterruptedException ex) {
             System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
         }
 
-        System.out.println(player.getName() + "," + " you need to wake up."); //////
+        System.out.println(player.getName() + "," + " We have many different flowers"); //////
 
         try {
-            Thread.sleep(3000);
+            Thread.sleep(1500);
         } catch (InterruptedException ex) {
             System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
         }
@@ -61,8 +61,8 @@ public class GameManager {
         System.out.println(" space here or add loading ascii art "); ///////
 
         Room startingRoom = new Room(
-            player.getName() + "'s " + "Bedroom",
-            "Your coziest room, figurines and posters decorating the wall. "
+            player.getName() + "'s " + "Whimsical Garden",
+            " A place where you can pretend to photosynthesise with nature. "
         
         );
 
@@ -71,16 +71,16 @@ public class GameManager {
         gameLoop(); 
 
         try {
-            Thread.sleep(3000);
+            Thread.sleep(1500);
         } catch (InterruptedException ex) {
         }
 
     }
 
     public void gameLoop() {
-        boolean floating = true;
+        boolean running = true;
 
-        while (floating) {
+        while (running) {
 
 
             System.out.println("\nWhat will you do?");
