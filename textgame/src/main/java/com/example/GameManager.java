@@ -1,3 +1,5 @@
+package com.example;
+
 import java.util.Scanner;
 
 
@@ -14,7 +16,7 @@ public class GameManager {
 
 //--------------------------------------------------------------
 
-    public void startGame() throws InterruptedException {
+    public void startGame() {
 
 
         ArtLoader.show("asciiArtFlower.txt");
@@ -26,35 +28,35 @@ public class GameManager {
 
         player = new Player(playerName);
 
-        // try {
+        try {
             Thread.sleep(3000);
-        // } catch (InterruptedException ex) {
-        //     System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
-        // }
+        } catch (InterruptedException ex) {
+            System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
+        }
 
-        System.out.println("Hi, " + player.getName() + "!");
+        System.out.println("Hi, " + player.getName() + "!"); //////
 
-        // try {
+        try {
             Thread.sleep(3000);
-        // } catch (InterruptedException ex) {
-        //     System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
-        // }
+        } catch (InterruptedException ex) {
+            System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
+        }
 
-        System.out.println(" It's nice to meet you. ");
+        System.out.println(" It's nice to meet you. "); /////
 
-        // try {
+        try {
             Thread.sleep(3000);
-        // } catch (InterruptedException ex) {
-        //     System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
-        // }
+        } catch (InterruptedException ex) {
+            System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
+        }
 
-        System.out.println(player.getName() + "," + " you need to wake up.");
+        System.out.println(player.getName() + "," + " you need to wake up."); //////
 
-        // try {
+        try {
             Thread.sleep(3000);
-        // } catch (InterruptedException ex) {
-        //     System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
-        // }
+        } catch (InterruptedException ex) {
+            System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
+        }
 
         System.out.println(" space here or add loading ascii art "); ///////
 
@@ -68,7 +70,10 @@ public class GameManager {
 
         gameLoop(); 
 
-        Thread.sleep(3000);
+        try {
+            Thread.sleep(3000);
+        } catch (InterruptedException ex) {
+        }
 
     }
 

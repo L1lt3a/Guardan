@@ -1,3 +1,5 @@
+package com.example;
+
 public class playerTest {
     
     public void testPlayerHealth() {
