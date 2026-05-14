@@ -15,7 +15,7 @@ have loading screen facts:  did u know that taking 10-15 min walks in nature is 
     gardening facts
     bees facts
 
-
+add game title in resources 
 
 
 
