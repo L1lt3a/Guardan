@@ -7,7 +7,7 @@ public class Main {
         GameManager game = new GameManager();
         game.startGame();
 
-// To run the code use the maven command (copy and paste): mvn -q exec:java "-Dexec.mainClass=com.example.Main" 
+// To run the code select run button and run project: textgame
 // maven commands:  mvn exec:java "-Dexec.mainClass=com.example.Main" -e
 // compile: mvn compile exec:java "-Dexec.mainClass=com.example.Main"
     }

@@ -20,16 +20,17 @@ public class GameManager {
 
 
         ArtLoader.show("asciiArtFlower.txt");
-        System.out.println(" GAME NAME GOES HERE ");
-        System.out.println(" ------------------- ");
-        System.out.println(" [Enter your name] ");
+        ArtLoader.show("title+desc.txt");
+        
+        System.out.println(" ------------------------------ ");
+        System.out.println("       [Enter your name]        ");
 
         String playerName = scanner.nextLine();
 
         player = new Player(playerName);
 
         try {
-            Thread.sleep(1500);
+            Thread.sleep(1000);
         } catch (InterruptedException ex) {
             System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
         }
@@ -37,7 +38,7 @@ public class GameManager {
         System.out.println("Hi, " + player.getName() + "!"); //////
 
         try {
-            Thread.sleep(1500);
+            Thread.sleep(1000);
         } catch (InterruptedException ex) {
             System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
         }
@@ -45,7 +46,7 @@ public class GameManager {
         System.out.println(" Welcome to your own Garden! "); /////
 
         try {
-            Thread.sleep(1500);
+            Thread.sleep(1000);
         } catch (InterruptedException ex) {
             System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
         }
@@ -53,7 +54,7 @@ public class GameManager {
         System.out.println(player.getName() + "," + " We have many different flowers"); //////
 
         try {
-            Thread.sleep(1500);
+            Thread.sleep(1000);
         } catch (InterruptedException ex) {
             System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
         }
@@ -71,7 +72,7 @@ public class GameManager {
         gameLoop(); 
 
         try {
-            Thread.sleep(1500);
+            Thread.sleep(1000);
         } catch (InterruptedException ex) {
         }
 

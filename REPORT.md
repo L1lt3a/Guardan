@@ -20,3 +20,9 @@ add game title in resources
 
 
 
+AI:
+design patterns I have chosen:
+
+singleton - my game configuration put into gameConfig.java
+observer - garden.java so players can look at their garden which updates the players plants so it knows the new change
+decorator - so I can add different traits to my plants so it can signify different worth for selling in plantTraits.java
