@@ -10,7 +10,9 @@ public class ArtLoader {
     private static Random random = new Random();
 
     private static List<String> files = Arrays.asList(
-        "asciiArtFlower.txt"
+        "starterPlant1.txt",
+        "starterPlant2.txt",
+        "starterPlant3.txt"
     );
 
 public static void show(String fileName) {

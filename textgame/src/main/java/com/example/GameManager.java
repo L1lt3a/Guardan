@@ -61,9 +61,15 @@ public class GameManager {
 
         System.out.println(" space here or add loading ascii art "); ///////
 
+        // Room startingRoom = new Room(
+        //     player.getName() + "'s " + "Whimsical Garden",
+        //     " A magical garden where only you hold the key to enter. A place where you can pretend to photosynthesise with nature. "
+        
+        // );
+
         Room startingRoom = new Room(
-            player.getName() + "'s " + "Whimsical Garden",
-            " A place where you can pretend to photosynthesise with nature. "
+            player.getName() + "'s " + "Starter House",
+            " Your first house! Feel at home or upgrade with sufficient funds. "
         
         );
 

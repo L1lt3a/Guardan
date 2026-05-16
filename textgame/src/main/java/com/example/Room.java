@@ -1,6 +1,6 @@
 package com.example;
 
-public class Room {
+public class Room {  //rename to place to avoid confusion
 
     private String roomName;
     private String description;
