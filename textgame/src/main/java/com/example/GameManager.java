@@ -91,10 +91,10 @@ public class GameManager {
 
 
             System.out.println("\nWhat will you do?");
-            System.out.println(" ");
-            System.out.println(" ");
-            System.out.println(" ");
-            System.out.println(" ");
+            System.out.println("1.  ");
+            System.out.println("2.  ");
+            System.out.println("3.  ");
+            System.out.println("4.  ");
 
             String action = scanner.nextLine();
 
@@ -141,9 +141,36 @@ public class GameManager {
                 String action = scanner.nextLine();
 
                 switch (action) {
+                    case "1":
+                    int playerDamage = (int)(Math.random()* 50) + 20;
+                    enemy.takeDamage(playerDamage);
+                    System.out.println("You used Insecticidal Soap Spray and deal " + playerDamage + " damage !");
+
+                    if (enemy.isAlive()) {
+                        int enemyDamage = enemy.doAttack();
+                        playerHealth -= enemyDamage;
+                        System.out.println("Oh no! You took " + enemyDamage + " damage !");
+                    }
+                    break;
+
+                    case "2":
+                    System.out.println("You ran away!");
+
+                    default:
+                    System.out.println("There's no action for that. . .");
 
                 }
             }
+
+            if (playerHealth <= 0) {
+                System.out.println(". . . Y O U  D I E D . . .");
+            }
+             else {
+                int earned = enemy.getMoneyDrop();
+                gameConfig.getInstance().addMoney(earned);
+                System.out.println("You defended your garden from the " + enemy.getName() + "!");
+                System.out.println("You earned £" + earned + "!");
+             }
         }
 
 } 
