@@ -28,5 +28,60 @@ public class gameConfig {
         }
         return instance;
     }
+
+    //---------------------------------------------------MONEY CONFIG------------------
+    public int getMoney() {
+        return money; 
+    }
+
+    public void addMoney(int amount) {
+        money += amount; 
+    }
     
+    public boolean spendMoney(int amount) {
+        if (money >= amount) {
+            money -= amount;
+            return true;
+        }
+        System.out.println("You're broke... :( ");
+        return false;
+    }
+    
+    // REMINDER FOR GAMEMANAGER:
+    // GameConfig.getInstance().addMoney(e.g 20);
+    // GameConfig.getInstance().getMoney();
+
+
+    //----------------------------------------------GARDEN INVENTORY CONFIG--------------------
+    public List<String> getGarden() {
+        return garden;
+    }
+
+    public void addPlant(String plant) {
+        garden.add(plant);
+    }
+
+    //---------------------------------------------------INVENTORY/ PURSE CONFIG----------
+    public List<String> getInventory() {
+        return inventory;
+    }
+
+    public void addToInventory(String item) {
+        inventory .add(item); 
+    }
+
+    public boolean removeFromInventory(String item) {
+        return inventory.remove(item);
+    }
+
+    //----------------------------------ROOM/ HOUSE CONFIG-------------------------
+    public String getCurrentRoom() {
+        return currentRoom;
+    }
+
+    public void setCurrentRoom(String room) {
+        currentRoom = room;
+    }
+
+
 }

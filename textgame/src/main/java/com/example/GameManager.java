@@ -125,7 +125,25 @@ public class GameManager {
             } 
 
         }
-    }
 
+    }
+        public void startCombat() {
+            Enemy enemy = EnemyTypes.createRandom();
+            int playerHealth = 1000;
+
+            System.out.println("A dangerous, rabid " + enemy.getName() + " has been awakened ! ! !");
+
+            while (enemy.isAlive() && playerHealth > 0) {
+                System.out.println("Your HP: " + playerHealth + " ! " + enemy.getName() + enemy.getHealth());
+                System.out.println("1. Attack?");
+                System.out.println("2. Run?");
+
+                String action = scanner.nextLine();
+
+                switch (action) {
+
+                }
+            }
+        }
 
 } 
