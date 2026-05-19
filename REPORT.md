@@ -28,4 +28,3 @@ design patterns I have chosen:
 singleton - my game configuration put into gameConfig.java (creational instance)
 observer - garden.java so players can look at their garden which updates the players plants so it knows the new change (behavioural)
 strategy - (behaviour) so enemies can have an attack strategy
-decorator - (structural) plants give upgrades to player like more hp and more dmg
