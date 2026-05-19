@@ -19,7 +19,7 @@ public class Shop {
         stock.put("Magical Flower", 1000);
     }
 
-    public void didsplayShop() {
+    public void displayShop() {
         System.out.println("\n*=== S H O P ===*");
         System.out.println("\n> Welcome! We have many plants in stock!");
         System.out.println("Balance: £" + gameConfig.getInstance().getMoney());

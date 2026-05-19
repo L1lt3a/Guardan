@@ -1,5 +1,6 @@
 package com.example;
 
+import java.util.List;
 import java.util.Scanner;
 
 
@@ -34,8 +35,10 @@ public class GameManager {
         System.out.println("       [Enter your name]        ");
 
         String playerName = scanner.nextLine();
-
         player = new Player(playerName);
+
+        
+
 
         try {
             Thread.sleep(1000);
@@ -59,7 +62,7 @@ public class GameManager {
             System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
         }
 
-        System.out.println(player.getName() + "," + " We have many different flowers"); //////
+        System.out.println(player.getName() + "," + " We have many different plants!"); //////
 
         try {
             Thread.sleep(1000);
@@ -67,18 +70,18 @@ public class GameManager {
             System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
         }
 
+
+        chooseStarterPlant();
+
+
         System.out.println(" space here or add loading ascii art "); ///////
 
-        // Room startingRoom = new Room(
-        //     player.getName() + "'s " + "Whimsical Garden",
-        //     " A magical garden where only you hold the key to enter. A place where you can pretend to photosynthesise with nature. "
-        
-        // );
 
+            ArtLoader.show("starterHouse.txt");
         Room startingRoom = new Room(
             player.getName() + "'s " + "Starter House",
             " Your first house! Feel at home or upgrade with sufficient funds. "
-        
+            
         );
 
         startingRoom.displayRoom();
@@ -92,6 +95,45 @@ public class GameManager {
 
     }
 
+
+        public void chooseStarterPlant() {
+            System.out.println("\nAs promised, you can choose your first plant for free!");
+            System.out.println("_______________________________________________________");
+            System.out.println("1. Daisy");
+            ArtLoader.show("starterPlant1.txt");
+            System.out.println("2. Cactus");
+            ArtLoader.show("starterPlant2.txt");
+            System.out.println("3. Tulip");
+            ArtLoader.show("starterPlant3.txt");
+
+            String choice = scanner.nextLine();
+            String starterPlant = "";
+
+            switch (choice) {
+                case "1":
+                starterPlant = "Daisy"; 
+                break;
+
+                case "2":
+                starterPlant = "Cactus"; 
+                break;
+
+                case "3":
+                starterPlant = "Tulip"; 
+                break;
+
+                default:
+                System.out.println("...What? I don't know what to do with that...nevermind, I'll just give you a daisy.");
+                starterPlant = "Daisy"; 
+                
+            }
+
+            garden.plantPlant(starterPlant);
+            System.out.println("\nCongratulations! You now have the " + starterPlant + " as your first plant! ");
+
+        }
+
+
     public void gameLoop() {
         boolean running = true;
 
@@ -102,7 +144,7 @@ public class GameManager {
             System.out.println("\nWhat's your interest right now?");
             System.out.println("1. Explore and find enemies?");
             System.out.println("2. View your magical garden? ");
-            System.out.println("3. Shop houses? ");
+            System.out.println("3. Visit plant shop? ");
             System.out.println("4. Check your balance? "); 
             System.out.println("5. Quit? ");
             System.out.println("\nEnter the number of the action you want to do:");
@@ -118,12 +160,12 @@ public class GameManager {
 
                 case "2":
                 System.out.println(" ");
-              //  showGardenMenu();
+                showGardenMenu();
                 break;
                 
                 case "3":
                 System.out.println(" ");
-              //  showShopMenu();
+                showShopMenu();
                 break;
                 
                 case "4":
@@ -150,10 +192,11 @@ public class GameManager {
             Enemy enemy = EnemyTypes.createRandom();
             int playerHealth = 1000;
 
-            System.out.println("A dangerous, rabid " + enemy.getName() + " has been awakened ! ! !");
+            System.out.println("> A dangerous, rabid " + enemy.getName() + " has been awakened ! ! !");
 
             while (enemy.isAlive() && playerHealth > 0) {
-                System.out.println("Your HP: " + playerHealth + " ! " + enemy.getName() + enemy.getHealth());
+                System.out.println("> Your HP: " + playerHealth + " ! " + enemy.getName() + " " +
+                 enemy.getHealth() + "HP");
                 System.out.println("1. Attack?");
                 System.out.println("2. Run?");
 
@@ -163,36 +206,84 @@ public class GameManager {
                     case "1":
                     int playerDamage = (int)(Math.random()* 50) + 20;
                     enemy.takeDamage(playerDamage);
-                    System.out.println("You used Insecticidal Soap Spray and deal " + playerDamage + " damage !");
+                    System.out.println("> You used Insecticidal Soap Spray and deal " + playerDamage + " damage !");
 
                     if (enemy.isAlive()) {
                         int enemyDamage = enemy.doAttack();
                         playerHealth -= enemyDamage;
-                        System.out.println("Oh no! You took " + enemyDamage + " damage !");
+                        System.out.println("> Oh no! You took " + enemyDamage + " damage !");
                     }
                     break;
 
                     case "2":
-                    System.out.println("You ran away!");
+                    System.out.println("> You ran away, safely!");
+                    break;
 
                     default:
-                    System.out.println(" You want to do what..? Uh... There's no action for that...  ");
+                    System.out.println("> You want to do what..? Uh... There's no action for that...  ");
 
                 }
             }
 
             if (playerHealth <= 0) {
-                System.out.println(". . . Y O U  D I E D . . .");
+                System.out.println("> . . . Y O U  D I E D . . .");
             }
              else {
                 int earned = enemy.getMoneyDrop();
                 gameConfig.getInstance().addMoney(earned);
-                System.out.println("You defended your garden from the " + enemy.getName() + "!");
-                System.out.println("You earned £" + earned + "!");
+                System.out.println("> You defended your garden from the " + enemy.getName() + "!");
+                System.out.println("> You earned £" + earned + "!");
              }
         }
 
-        
+        public void showGardenMenu() {
+            garden.display();
+            System.out.println("\nInventory: " +gameConfig.getInstance().getInventory());
+            System.out.println("1. Use your plant from inventory? ");
+            System.out.println("2. Exit?");
+
+            String action = scanner.nextLine();
+            switch (action) {
+
+                case "1":
+                List<String> inv = gameConfig.getInstance().getInventory();
+                if (inv.isEmpty()) {
+                    System.out.println("> Your invemtory is empty.");
+                }
+                else {
+                    System.out.println("Which flower? (Enter name only)");
+                    for (String f : inv) System.out.println("- " + f);
+                    String choice = scanner.nextLine();
+                    if (gameConfig.getInstance().removeFromInventory(choice)) {
+                        garden.plantPlant(choice);
+
+                    }
+                    else {
+                        System.out.println("> It seems that you don't have the plant...");
+                    }
+                }
+                break;
+
+                case "2":
+                break;
+            }
+        }
+
+
+        public void showShopMenu() {
+            shop.displayShop();
+            String input = scanner.nextLine();
+            try {
+                int choice = Integer.parseInt(input);
+                if (choice == 0) return;
+                shop.buyPlant(choice, garden);
+
+            } 
+            catch (NumberFormatException e) {
+                System.out.println("> Enter a number:");
+
+            }
+        }
 
 
 } 
