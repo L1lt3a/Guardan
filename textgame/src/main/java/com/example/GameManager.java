@@ -73,8 +73,14 @@ public class GameManager {
 
         chooseStarterPlant();
 
+        try {
+            Thread.sleep(1000);
+        } catch (InterruptedException ex) {
+            System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
+        }
+        
 
-        System.out.println(" space here or add loading ascii art "); ///////
+        System.out.println("================================================"); ///////
 
 
             ArtLoader.show("starterHouse.txt");
@@ -99,6 +105,13 @@ public class GameManager {
         public void chooseStarterPlant() {
             System.out.println("\nAs promised, you can choose your first plant for free!");
             System.out.println("_______________________________________________________");
+
+        try {
+            Thread.sleep(1000);
+        } catch (InterruptedException ex) {
+            System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
+        }
+
             System.out.println("1. Daisy");
             ArtLoader.show("starterPlant1.txt");
             System.out.println("2. Cactus");
@@ -139,14 +152,34 @@ public class GameManager {
 
         while (running) {
 
+        try {
+            Thread.sleep(1000);
+        } catch (InterruptedException ex) {
+            System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
+        }
+
             System.out.println("\n > " + gameConfig.getInstance().getCurrentRoom() + " <");
             System.out.println("Balance: £" + gameConfig.getInstance().getMoney());
             System.out.println("\nWhat's your interest right now?");
+
+        try {
+            Thread.sleep(1000);
+        } catch (InterruptedException ex) {
+            System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
+        }
+
             System.out.println("1. Explore and find enemies?");
             System.out.println("2. View your magical garden? ");
             System.out.println("3. Visit plant shop? ");
             System.out.println("4. Check your balance? "); 
             System.out.println("5. Quit? ");
+
+        try {
+            Thread.sleep(1000);
+        } catch (InterruptedException ex) {
+            System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
+        }
+
             System.out.println("\nEnter the number of the action you want to do:");
 
             String action = scanner.nextLine();
@@ -192,11 +225,30 @@ public class GameManager {
             Enemy enemy = EnemyTypes.createRandom();
             int playerHealth = 1000;
 
+        try {
+            Thread.sleep(700);
+        } catch (InterruptedException ex) {
+            System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
+        }
+
             System.out.println("> A dangerous, rabid " + enemy.getName() + " has been awakened ! ! !");
+
+        try {
+            Thread.sleep(700);
+        } catch (InterruptedException ex) {
+            System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
+        }
 
             while (enemy.isAlive() && playerHealth > 0) {
                 System.out.println("> Your HP: " + playerHealth + " ! " + enemy.getName() + " " +
                  enemy.getHealth() + "HP");
+
+        try {
+            Thread.sleep(700);
+        } catch (InterruptedException ex) {
+            System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
+        }
+
                 System.out.println("1. Attack?");
                 System.out.println("2. Run?");
 
@@ -226,7 +278,13 @@ public class GameManager {
             }
 
             if (playerHealth <= 0) {
-                System.out.println("> . . . Y O U  D I E D . . .");
+                System.out.println("====================================");
+                System.out.println(" ");
+                System.out.println("                :(                  ");
+                System.out.println(" ");
+                System.out.println("    > . . . Y O U  D I E D . . .    ");
+                System.out.println(" ");
+                System.out.println("====================================");
             }
              else {
                 int earned = enemy.getMoneyDrop();
@@ -239,6 +297,13 @@ public class GameManager {
         public void showGardenMenu() {
             garden.display();
             System.out.println("\nInventory: " +gameConfig.getInstance().getInventory());
+
+        try {
+            Thread.sleep(700);
+        } catch (InterruptedException ex) {
+            System.getLogger(GameManager.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
+        }
+
             System.out.println("1. Use your plant from inventory? ");
             System.out.println("2. Exit?");
 
