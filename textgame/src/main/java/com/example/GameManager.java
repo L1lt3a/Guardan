@@ -8,9 +8,17 @@ import java.util.Scanner;
 public class GameManager {
     private Scanner scanner;
     private Player player;
+    private Garden garden;
+    private Shop shop;
 
     public GameManager() {
         scanner = new Scanner(System.in);
+        garden = new Garden();
+        shop = new Shop();
+
+        //my observer for garden
+        garden.addObservers(plants -> 
+            System.out.println("-Garden has " + plants.size() + " plant/s-"));
     
     }
 
@@ -89,12 +97,15 @@ public class GameManager {
 
         while (running) {
 
-
-            System.out.println("\nWhat will you do?");
-            System.out.println("1.  ");
-            System.out.println("2.  ");
-            System.out.println("3.  ");
-            System.out.println("4.  ");
+            System.out.println("\n > " + gameConfig.getInstance().getCurrentRoom() + " <");
+            System.out.println("Balance: £" + gameConfig.getInstance().getMoney());
+            System.out.println("\nWhat's your interest right now?");
+            System.out.println("1. Explore and find enemies?");
+            System.out.println("2. View your magical garden? ");
+            System.out.println("3. Shop houses? ");
+            System.out.println("4. Check your balance? "); 
+            System.out.println("5. Quit? ");
+            System.out.println("\nEnter the number of the action you want to do:");
 
             String action = scanner.nextLine();
 
@@ -102,25 +113,33 @@ public class GameManager {
                 
                 case "1":
                 System.out.println(" ");
+                startCombat();
                 break;
 
                 case "2":
                 System.out.println(" ");
+              //  showGardenMenu();
                 break;
                 
                 case "3":
                 System.out.println(" ");
+              //  showShopMenu();
                 break;
                 
                 case "4":
-                System.out.println(" ");
+                System.out.println("You currently have: £" + gameConfig.getInstance().getMoney() + "\n Need more money? Find enemies to collect their loot!");
                 break;
                 
                 case "5":
-                System.out.println(" ");
+                System.out.println("Awh, it was nice having you here. Thanks for playing " + player.getName() + "! Have a great day and I hope to see you soon, Goodbye! ");
+                ArtLoader.show("endTitle.txt");
+                ArtLoader.show("asciiArtFlower.txt");            
+                running = false;
                 break;
                 
-
+                default:
+                System.out.println(" You want to do what..? Uh... There's no action for that... pick 1-5! ");
+                
 
             } 
 
@@ -157,7 +176,7 @@ public class GameManager {
                     System.out.println("You ran away!");
 
                     default:
-                    System.out.println("There's no action for that. . .");
+                    System.out.println(" You want to do what..? Uh... There's no action for that...  ");
 
                 }
             }
@@ -172,5 +191,8 @@ public class GameManager {
                 System.out.println("You earned £" + earned + "!");
              }
         }
+
+        
+
 
 } 
