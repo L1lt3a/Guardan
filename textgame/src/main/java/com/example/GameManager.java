@@ -269,7 +269,7 @@ public class GameManager {
 
                     case "2":
                     System.out.println("> You ran away, safely!");
-                    break;
+                    return;
 
                     default:
                     System.out.println("> You want to do what..? Uh... There's no action for that...  ");
