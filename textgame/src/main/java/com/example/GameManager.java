@@ -141,9 +141,9 @@ public class GameManager {
                 
             }
 
-            Plants plants = PlantDesign
-
-            garden.plantPlant(starterPlant);
+            Plants plants = plantTraits.create(starterPlant);
+            gameConfig.getInstance().addPlant(plants);
+            System.out.println("Garden size = " + gameConfig.getInstance().getGarden().size());
             System.out.println("\nCongratulations! You now have the " + starterPlant + " as your first plant! ");
 
         }
@@ -225,7 +225,7 @@ public class GameManager {
     }
         public void startCombat() {
             Enemy enemy = EnemyTypes.createRandom();
-            int playerHealth = 1000;
+            int playerHealth = 1000 + gameConfig.getInstance().getTotalHpBonus();
 
         try {
             Thread.sleep(700);
@@ -258,7 +258,7 @@ public class GameManager {
 
                 switch (action) {
                     case "1":
-                    int playerDamage = (int)(Math.random()* 50) + 20;
+                    int playerDamage = (int)(Math.random()* 50) + 20 + gameConfig.getInstance().getTotalDamageBonus();
                     enemy.takeDamage(playerDamage);
                     System.out.println("> You used Insecticidal Soap Spray and deal " + playerDamage + " damage !");
 
@@ -318,11 +318,11 @@ public class GameManager {
                     System.out.println("> Your invemtory is empty.");
                 }
                 else {
-                    System.out.println("Which flower? (Enter name only)");
+                    System.out.println("Which flower? (Enter name of plant exactly as is!)");
                     for (String f : inv) System.out.println("- " + f);
                     String choice = scanner.nextLine();
                     if (gameConfig.getInstance().removeFromInventory(choice)) {
-                        Plants plants = PlantDesign.create(choice);
+                        Plants plants = plantTraits.create(choice);
                         gameConfig.getInstance().addPlant(plants);
                         System.out.println("Planted " + plants.getDescription());
 

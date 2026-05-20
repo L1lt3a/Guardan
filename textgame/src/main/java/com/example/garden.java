@@ -34,7 +34,8 @@ public class Garden {
     public void display() {
         System.out.println("\n*=== Your Garden ===* ");
 
-        if (plants.isEmpty()) {
+        
+        if (gameConfig.getInstance().getGarden().isEmpty()) {
             System.out.println("Your garden can't be a garden without plants! \nBuy some in the shop");
         }
         else {
@@ -44,14 +45,11 @@ public class Garden {
             System.out.println(">========================================================<");
             System.out.println("Total HP Bonus: +" + gameConfig.getInstance().getTotalHpBonus());
             System.out.println("Total DMG Bonus: +" + gameConfig.getInstance().getTotalDamageBonus());
-            
-            for (int i = 0; i < plants.size(); i++) {
-                System.out.println(" " + (i + 1) + ". " + plants.get(i));
-            }
-        }
+
+
         System.out.println(">========================================================<");
     }
 
-    public List<String> getPlants() { return plants;}
+}
 
 }
