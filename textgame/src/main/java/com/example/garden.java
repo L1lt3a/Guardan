@@ -38,6 +38,13 @@ public class Garden {
             System.out.println("Your garden can't be a garden without plants! \nBuy some in the shop");
         }
         else {
+            for (Plants f : gameConfig.getInstance().getGarden()) {
+                System.out.println(" - " + f.getDescription());
+            }
+            System.out.println(">========================================================<");
+            System.out.println("Total HP Bonus: +" + gameConfig.getInstance().getTotalHpBonus());
+            System.out.println("Total DMG Bonus: +" + gameConfig.getInstance().getTotalDamageBonus());
+            
             for (int i = 0; i < plants.size(); i++) {
                 System.out.println(" " + (i + 1) + ". " + plants.get(i));
             }

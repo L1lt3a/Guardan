@@ -141,6 +141,8 @@ public class GameManager {
                 
             }
 
+            Plants plants = PlantDesign
+
             garden.plantPlant(starterPlant);
             System.out.println("\nCongratulations! You now have the " + starterPlant + " as your first plant! ");
 
@@ -320,7 +322,9 @@ public class GameManager {
                     for (String f : inv) System.out.println("- " + f);
                     String choice = scanner.nextLine();
                     if (gameConfig.getInstance().removeFromInventory(choice)) {
-                        garden.plantPlant(choice);
+                        Plants plants = PlantDesign.create(choice);
+                        gameConfig.getInstance().addPlant(plants);
+                        System.out.println("Planted " + plants.getDescription());
 
                     }
                     else {

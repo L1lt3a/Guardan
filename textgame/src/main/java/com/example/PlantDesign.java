@@ -20,5 +20,10 @@ public abstract class PlantDesign implements Plants{
         return plant.getDescription();
     }
 
+    protected static Plants create(String choice) {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'create'");
+    }
+
 
 }
