@@ -19,20 +19,25 @@ public class Player{
         return health;
     }
     
-public void takeDamage(int damage) {
-    health -= damage;
 
-    if (health < 0) {
-        health = 0;
-    }
-}
+    // PERSONAL NOTES:
+//These are not used since I placed startCombat with player in GameManager.java because it's easier to me
+// > but for future improvements and enhancements, I will use this for player traits/ skills features 
 
-public void heal(int amount) {
-    health += amount;
+// public void takeDamage(int damage) {
+//     health -= damage;
 
-    if (health > 1000) {
-        health = 1000;
-    }
-}
+//     if (health < 0) {
+//         health = 0;
+//     }
+// }
+
+// public void heal(int amount) {
+//     health += amount;
+
+//     if (health > 1000) {
+//         health = 1000;
+//     }
+// }
 
 }

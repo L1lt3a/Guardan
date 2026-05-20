@@ -23,7 +23,10 @@ public class MoneySingletonTest {
     
     @Test
     public void testSameGarden() {
-        
+        gameConfig instance1 = gameConfig.getInstance();
+        gameConfig instance2 = gameConfig.getInstance();
+        assertSame(instance1.getGarden(), instance2.getGarden());        
+
     }
 
 }

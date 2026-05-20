@@ -24,7 +24,7 @@ public static void show(String fileName) {
         }
         String lines = new String(stream.readAllBytes());
         System.out.println(lines);
-    } catch (Exception e) {
+    } catch (Exception e) { // just in case the ascii doesn't work or load, there is a backup message to make the game seem a little funny
 
         System.out.println("Unfortunately, the art iss currently taking it's beauty sleep...");
 
@@ -34,7 +34,7 @@ public static void show(String fileName) {
         }
         
 
-        System.out.println("OUT OF ORDER - just pretend there's a preety rose here");
+        System.out.println("OUT OF ORDER - just pretend there's a pretty rose here");
 
         e.printStackTrace();
     }

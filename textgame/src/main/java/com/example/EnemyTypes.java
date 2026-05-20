@@ -2,7 +2,7 @@ package com.example;
 
 import java.util.Random;
 
-public class EnemyTypes {
+public class EnemyTypes { //I may have used factory for this 
     private static Random random = new Random();
 
     public static Enemy createRandom() {
