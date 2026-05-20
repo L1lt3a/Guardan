@@ -18,7 +18,7 @@ have loading screen facts:  did u know that taking 10-15 min walks in nature is 
 add game title in resources 
 
 
-Currently, I am using player.java for the name only and not for the damage and health and other properties but that will be one of my future developments and improvemtns as it will be good to add a health system with healing where you can control the player in player.java than in startCombat() in gameManager.java. I also intend to add a house system where you can upgrade your houses and that can get you different traits and items. In addition to my future improvements, I want to add more enemies and maybe stages to these enemies so theres a bigger variety to make my game interestong. I was also suggested by my friend who I let test the gme to add a concequence if the player dies to the enemy like loosing a certain amount of money.
+Currently, I am using player.java for the name only and not for the damage and health and other properties but that will be one of my future developments and improvemtns as it will be good to add a health system with healing where you can control the player in player.java than in startCombat() in gameManager.java. I also intend to add a house system where you can upgrade your houses and that can get you different traits and items. In addition to my future improvements, I want to add more enemies and maybe stages to these enemies so theres a bigger variety to make my game interestong. I was also suggested by my friend who I let test the gme to add a concequence if the player dies to the enemy like loosing a certain amount of money. I think adding a medium strong attack will be useful for making a wider range of enemies 
 
 AI: 
 
