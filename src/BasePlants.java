@@ -1,4 +1,4 @@
-package com.example;
+
 
 public class BasePlants implements Plants {
     private String name;
