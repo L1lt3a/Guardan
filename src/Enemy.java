@@ -32,7 +32,7 @@ public class Enemy {
     }
 
     public int doAttack() {
-        System.out.println("The" + name + " " + attackStrategy.describe() + " ! ");
+        System.out.println("The " + name + " " + attackStrategy.describe() + " ! ");
         return attackStrategy.attack();
     }
 

@@ -132,7 +132,7 @@ public class plantTraits {
                     return 155; 
                 }
                 public String getDescription() {
-                    return "Magical Flower [ +10 HP, +5 dmg !BONUS!]";
+                    return "Magical Flower [ +350 HP, +155 dmg !BONUS!]";
                 }
             };
 
