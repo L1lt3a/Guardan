@@ -10,9 +10,9 @@ public class gameConfig {
     private static gameConfig instance;
 
     private int money;
-    private List<String> garden;
+    private List<Plants> garden;
     private List<String> inventory; //maybe rename to purse or pocket if no time to code other plans
-    private String currentRoom; //if unable to finish inside house room then change to currenthouse 
+    private String currentRoom; //if unable to finish inside house room then change to currenthouse (for future imrovements)
 
 
     private gameConfig() {
@@ -53,13 +53,25 @@ public class gameConfig {
 
 
     //----------------------------------------------GARDEN INVENTORY CONFIG--------------------
-    public List<String> getGarden() {
+    public List<Plants> getGarden() {
         return garden;
     }
 
-    public void addPlant(String plant) {
+    public void addPlant(Plants plant) {
         garden.add(plant);
     }
+
+    public int getTotalHpBonus() {
+        int total = 0;
+        for (Plants f : garden) total += f.getHpBonus();
+        return total;
+     }
+
+     public int getTotalDamageBonus() {
+        int total = 0;
+        for (Plants f : garden) total += f.getDamageBonus();
+        return total;
+     }
 
     //---------------------------------------------------INVENTORY/ PURSE CONFIG----------
     public List<String> getInventory() {
