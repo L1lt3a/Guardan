@@ -226,6 +226,7 @@ public class GameManager {
         public void startCombat() {
             Enemy enemy = EnemyTypes.createRandom();
             int playerHealth = 1000 + gameConfig.getInstance().getTotalHpBonus();
+            
 
         try {
             Thread.sleep(700);

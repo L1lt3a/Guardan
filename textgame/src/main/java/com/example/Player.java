@@ -7,7 +7,7 @@ public class Player{
 
     public Player(String name) {
         this.name = name;
-        this.health = 850;
+        this.health = 1000;
 
     }
 
@@ -30,8 +30,8 @@ public void takeDamage(int damage) {
 public void heal(int amount) {
     health += amount;
 
-    if (health > 850) {
-        health = 850;
+    if (health > 1000) {
+        health = 1000;
     }
 }
 

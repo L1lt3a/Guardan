@@ -9,14 +9,23 @@ public class Shop {
     public Shop() {
         stock = new LinkedHashMap<>();
         stock.put("Daisy", 100);
+        ArtLoader.show("starterPlant1.txt");
         stock.put("Cactus", 250);
+        ArtLoader.show("starterPlant2.txt");
         stock.put("Tulip", 190);
+        ArtLoader.show("starterPlant3.txt");
         stock.put("Daffodil", 300);
+        ArtLoader.show("daffodil.txt");
         stock.put("Sunflower", 450);
+        ArtLoader.show("sunflower.txt");
         stock.put("Orchids", 600);
+        ArtLoader.show("orchids.txt");
         stock.put("Hibiscus", 750);
+        ArtLoader.show("hibiscus.txt");
         stock.put("Vase of Cloud Flowers", 900);
+        ArtLoader.show("cloudF.txt");
         stock.put("Magical Flower", 1000);
+        ArtLoader.show("magicF.txt");
     }
 
     public void displayShop() {

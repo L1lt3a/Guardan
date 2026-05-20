@@ -7,9 +7,9 @@ import java.util.Random;
 
 public class ArtLoader {
     
-    private static Random random = new Random();
+    private static Random random = new Random(); //For future improvements, I plan to add a mystery plant box where you get a random flower
 
-    private static List<String> files = Arrays.asList(
+    private static List<String> files = Arrays.asList( //Not used yet but will be used for future
         "starterPlant1.txt",
         "starterPlant2.txt",
         "starterPlant3.txt"
