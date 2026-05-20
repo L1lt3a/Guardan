@@ -8,11 +8,11 @@ public class Shop {
 
     public Shop() {
         stock = new LinkedHashMap<>();
-        stock.put("Daisy", 100);
+        stock.put("Daisy", 180);
         ArtLoader.show("starterPlant1.txt");
         stock.put("Cactus", 250);
         ArtLoader.show("starterPlant2.txt");
-        stock.put("Tulip", 190);
+        stock.put("Tulip", 255);
         ArtLoader.show("starterPlant3.txt");
         stock.put("Daffodil", 650);
         ArtLoader.show("daffodil.txt");

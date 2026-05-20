@@ -22,13 +22,13 @@ public class plantTraits {
             case "Daisy":
             return new PlantDesign(new BasePlants("Daisy")) {
                 public int getHpBonus() {
-                    return 40;
+                    return 25;
                 }
                 public int getDamageBonus() { 
-                    return 40; 
+                    return 25; 
                 }
                 public String getDescription() {
-                    return "Daisy [+40 HP, +40 dmg !BONUS!]";
+                    return "Daisy [+25 HP, +25 dmg !BONUS!]";
                 }
             };
 
@@ -51,10 +51,10 @@ public class plantTraits {
                     return 15;
                 }
                 public int getDamageBonus() { 
-                    return 50; 
+                    return 55; 
                 }
                 public String getDescription() {
-                    return "Tulip [ +15 HP, +50 dmg !BONUS!]";
+                    return "Tulip [ +15 HP, +55 dmg !BONUS!]";
                 }
             };
             
@@ -126,13 +126,13 @@ public class plantTraits {
             case "Magical Flower":
             return new PlantDesign(new BasePlants("Magical Flower")) {
                 public int getHpBonus() {
-                    return 350;
+                    return 400;
                 }
                 public int getDamageBonus() { 
-                    return 155; 
+                    return 400; 
                 }
                 public String getDescription() {
-                    return "Magical Flower [ +350 HP, +155 dmg !BONUS!]";
+                    return "Magical Flower [ +400 HP, +400 dmg !BONUS!]";
                 }
             };
 
