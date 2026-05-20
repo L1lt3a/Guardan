@@ -14,17 +14,17 @@ public class Shop {
         ArtLoader.show("starterPlant2.txt");
         stock.put("Tulip", 190);
         ArtLoader.show("starterPlant3.txt");
-        stock.put("Daffodil", 300);
+        stock.put("Daffodil", 650);
         ArtLoader.show("daffodil.txt");
-        stock.put("Sunflower", 450);
+        stock.put("Sunflower", 550);
         ArtLoader.show("sunflower.txt");
-        stock.put("Orchids", 600);
+        stock.put("Orchids", 825);
         ArtLoader.show("orchids.txt");
-        stock.put("Hibiscus", 750);
+        stock.put("Hibiscus", 1000);
         ArtLoader.show("hibiscus.txt");
-        stock.put("Vase of Cloud Flowers", 900);
+        stock.put("Vase of Cloud Flowers", 2500);
         ArtLoader.show("cloudF.txt");
-        stock.put("Magical Flower", 1000);
+        stock.put("Magical Flower", 5000);
         ArtLoader.show("magicF.txt");
     }
 
