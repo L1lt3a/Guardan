@@ -1,4 +1,7 @@
-# CS1OP-TextGame
+### CS1OP-TextGame
+
+# GUARDEN
+
 ----------------------------------------------------------------------------------------------------
 ## BRIEF DESCRIPTION
 
@@ -7,7 +10,14 @@ This is a text game played only in the terminal. For context the game is about m
 
 ## FEATURES
 
-Entering name, 
+- Name the player
+- Shop system
+- Own a garden
+- Plants traits and have HP & DMG boost
+- Attack enemies
+- Money system (you get currency from enemies)
+- ASCII art Title screen and Quit screen
+- Inventory system
 
 
 ## RULES/ HOW TO RUN IT
@@ -19,62 +29,7 @@ Since it is a looped game, there are no specific commands as the menu screen wil
 
 ## ASSUMPTIONS
 
-
-
-## TECH USED
-
-- Claude AI
-- GitLab
-- Git
-- Maven
-- Java
-- VScode 
-- Command Prompt
-
-
-## PROJECT STRUCTURE
-
-CS1OP-TextGame/<br>
-├── src/<br>
-│ ├── Main.java<br>
-│ ├── GameManager.java<br>
-│ ├── Player.java<br>
-│ ├── [other java files]<br>
-├── resources/<br>
-│ ├── [my txt files for ASCII art]<br>
-├── tests/<br>
-│ ├── [Unit test files]<br>
-├── README.md<br>
-├── REPORT.md<br>
-└── .gitignore<br>
-
-
-## DESIGN PATTERNS
-
-The design patterns I've used in my coursework are:
-- Singleton (Creational instance) - my game configuration put into gameConfig.java. 
-- Observer (Behavioural) - Garden.java is implemenented so it knows the new changes and notifies the observers and updates the player's plants.
-- Strategy (Behaviour) - So enemies can have an attack strategy.
-
-
-## TESTING
-
-
-
-## AI USAGE
-
-I used Claude AI to help me figure out why my code was giving out errors whilst trying to run, what kinds of testing I should use and do for my game, as well as research on how to use my chosen design patterns (Singleton, Observer, Strategy).
-
-
-## CREDITS/ REFERENCES
-
-- https://www.youtube.com/watch?v=tb_-WVfGpbA For Dlaying messages
-- https://www.youtube.com/watch?v=O5kcoOOFXlo Hashmaps
-- https://www.youtube.com/watch?v=Om3qzMoaIUo Switch
-- https://www.youtube.com/watch?v=VMZLPl16P5c Random 
-- https://www.youtube.com/watch?v=-oLDJ2dbadA Observer
-- https://www.asciiart.eu/image-to-ascii ASCII art 
-
-
-
+- Game does not support save files 
+- Combat only uses one weapon (anti-pest spray)
+- Termin
 

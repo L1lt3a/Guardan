@@ -208,9 +208,11 @@ public class GameManager {
                 break;
                 
                 case "5":
-                System.out.println("=============================================================================================================================");
+                System.out.println("===============================================================================================================================================");
                 System.out.println("  ");
-                System.out.println("        > Awh, it was nice having you here. Thanks for playing, " + player.getName() + "! Have a great day and I hope to see you soon, Goodbye! ");
+                System.out.println("  > Awh, it was nice having you here. Thanks for playing, " + player.getName() + "! Have a great day and I hope to see you soon, Goodbye! ");
+                System.out.println("  ");
+                System.out.println("===============================================================================================================================================");
                 ArtLoader.show("endTitle.txt");
                 ArtLoader.show("asciiArtFlower.txt");            
                 running = false;
