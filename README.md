@@ -31,5 +31,9 @@ Since it is a looped game, there are no specific commands as the menu screen wil
 
 - Game does not support save files 
 - Combat only uses one weapon (anti-pest spray)
-- Termin
+- Combat and inventory systems are very simplified
+- Game loops after killing boss enemy
+- Player should input valid menu choices
+
+### Made by Anthea Gayle Padilla
 
