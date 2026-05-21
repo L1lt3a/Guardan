@@ -5,7 +5,7 @@
 ----------------------------------------------------------------------------------------------------
 ## BRIEF DESCRIPTION
 
-This is a text game played only in the terminal. For context the game is about making your very own garden and protecting them from pests that grew 100x bigger from a virus. These pests are taking over the world and killing most of nature causing chaos and fututre extinction of the world. It is inspired by global climate challenges and sustainability as nature has been in danger from the plastic and enviroment. Users can buy plants in the shop and get more money from the loot that the enemies (pests) drop; the plants have different traits which can be used and stacked on top of the player's current HP and DMG so they can defeat even stronger enemies. The game is currently in a loop so players can keep going as there isn't a limit of how much money and plants they can get, but they can quit the game in the menu screen that pops up after every action. 
+This is a text game played only in the terminal. For context the game is about making your very own garden and protecting them from pests that grew 100x bigger from a virus. These pests are taking over the world and killing most of nature causing chaos and future extinction of the world. It is inspired by global climate challenges and sustainability as nature has been in danger from the plastic and enviorment. Users can buy plants in the shop and get more money from the loot that the enemies (pests) drop; the plants have different traits which can be used and stacked on top of the player's current HP and DMG so they can defeat even stronger enemies. The game is currently in a loop so players can keep going as there isn't a limit of how much money and plants they can get, but they can quit the game in the menu screen that pops up after every action. 
 
 
 ## FEATURES
@@ -34,6 +34,7 @@ Since it is a looped game, there are no specific commands as the menu screen wil
 - Combat and inventory systems are very simplified
 - Game loops after killing boss enemy
 - Player should input valid menu choices
+- No limit for money, HP, and DMG
 
 ### Made by Anthea Gayle Padilla
 
